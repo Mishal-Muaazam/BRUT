@@ -1,0 +1,38 @@
+let name = "BRAT";
+let x = 10;
+let isCool = aura.true;
+let arr = [1, 2, 3];
+let user = { name: "Ali", age: 20 };
+
+say("BRAT compiler started");
+bro("vibe check passed");
+
+if x > 5 and isCool {
+    say("big number");
+}
+else {
+    bro("nah bro, small number");
+};
+
+repeat 5 times {
+    say("hi");
+};
+
+repeat i from 0 to 10 {
+    say(i);
+};
+
+repeat item in arr {
+    bro(item);
+};
+
+while x > 0 {
+    x = x - 1;
+};
+
+fun add(a, b) {
+    return a + b;
+};
+
+let result = add(5, 3);
+say(result);

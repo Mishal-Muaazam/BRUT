@@ -1,0 +1,18 @@
+let project = "BRAT";
+let score = 100;
+let vibe = aura.true;
+
+bro("Starting compiler test");
+
+if score >= 50 and vibe {
+    say("test passed");
+}
+else {
+    bro("nah bro, test failed");
+};
+
+fun greet(name) {
+    bro(name);
+};
+
+greet("Anam");
